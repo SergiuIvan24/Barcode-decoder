@@ -1,0 +1,5 @@
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E172] Type Error: /home/sergiu/TEMA_1_PP/src/main/scala/Decoder.scala:210:10 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m210 |[0m      [33mif[0m (firstDigit(code.drop([31m1[0m)) != code.head._2)[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m    |[0m          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0mValues of types Option[Types.Digit] and Types.Digit cannot be compared with == or !=[0m
+[0m[[0m[31merror[0m] [0m[0mone error found[0m

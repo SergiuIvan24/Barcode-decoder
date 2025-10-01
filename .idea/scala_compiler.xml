@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ScalaCompilerConfiguration">
+    <option name="separateProdTestSources" value="true" />
+    <profile name="sbt 1" modules="TEMA_1_PP,TEMA_1_PP.main,TEMA_1_PP.test,tema_1_pp,tema_1_pp.main,tema_1_pp.test,untitled,untitled.main,untitled.test" />
+  </component>
+</project>
